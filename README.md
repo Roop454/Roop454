@@ -17,7 +17,7 @@
 - 🎓 Pursuing **B.E. in Computer Science Engineering** at **Chandigarh University** (2023–2027) · CGPA **7.95/10**
 - 💻 I build **full-stack web apps**, **AI-driven platforms**, and **predictive analytics** solutions
 - ☁️ Certified across **AWS**, **Azure AI**, and **Oracle Cloud Infrastructure**
-- 🚀 Delivered **4+ scalable web solutions** and integrated **15+ RESTful APIs**, improving efficiency & engagement by up to **40%**
+- 🚀 Built and deployed a **retail analytics dashboard** and an **ML delivery-time predictor**, both with live demos
 - 🌱 Currently deepening my skills in **Machine Learning, Cloud Computing & DSA**
 - 💡 Explore my work on my [**live portfolio**](https://roop454.github.io/portfolio/)!
 
@@ -38,6 +38,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
 **Databases & Cloud**
@@ -56,31 +57,19 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Roop454&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Roop454&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roop454&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
 ### 📌 Featured Projects
 
-**🎓 [Adaptive Learning Platform](https://github.com/Roop454)** · `React` `Node.js` `Express` `MongoDB` `Python`
-> AI-driven adaptive learning platform personalizing course recommendations by skill level and behavior — **+40% content relevance**. Real-time user profiling across 500+ records, 10+ integrated REST APIs, and adaptive algorithms boosting retention by 30%.
+**📦 [Amazon Delivery Time Prediction](https://github.com/Roop454/amazon-delivery-time-prediction)** · `Python` `scikit-learn` `FastAPI` `pandas` `JavaScript` · [Live demo](https://amazon-delivery-time-prediction-xchv.onrender.com)
+> Predicts delivery time from distance, traffic, weather, vehicle type and warehouse load. Gradient Boosting model trained on 9,000 synthetic records, with a mean error of **8.9 minutes** (R² 0.98) on held-out synthetic data. Served through a FastAPI backend with a web interface. *The demo can take up to a minute to wake up.*
 
-**🛒 [Integrated Retail Analytics](https://github.com/Roop454)** · `React` `Node.js` `Express` `MongoDB` `Power BI`
-> Retail analytics platform with 8+ interactive dashboards tracking sales, inventory, and KPIs across 1,000+ entries in real time — **+30% reporting efficiency** and +40% dashboard usability.
+**🛒 [Integrated Retail Analytics](https://github.com/Roop454/integrated-retail-analytics)** · `React` `TypeScript` `FastAPI` `Docker` · [Live demo](https://integrated-retail-analytics.vercel.app)
+> Dashboard for revenue, orders, units sold and store performance, with filters for date, store and category and comparison against the previous period. Runs on 2,900+ generated sales records, with backend tests and CI.
 
-**📦 [Amazon Delivery Time Prediction](https://github.com/Roop454)** · `Python` `Machine Learning` `Node.js` `React`
-> ML delivery-time prediction system trained on 10,000+ logistics records — **+28% estimation accuracy**. Served via 5+ backend APIs for real-time forecasts with interactive result visualization.
+**🎓 [Adaptive Learning Platform](https://github.com/Roop454/adaptive-learning-platform)** · `React` `Node.js` `Express` `MongoDB` `Python`
+> Recommends the next lesson from a learner's quiz history, using an Elo/IRT-style skill estimate for each topic. Includes 10 REST endpoints, JWT authentication and progress analytics.
 
-**🔧 [Parkash Engg. Works — Business Website](https://github.com/Roop454)** · `React` `Node.js` `Bootstrap` `HTML` `CSS` `JS`
-> Responsive business website for a sanitary &amp; plumbing store — **+45% digital reach**. 4+ interactive pages, reusable components, and a validated contact form cutting invalid submissions by 30%.
+**🔧 [Parkash Engg. Works — Business Website](https://github.com/Roop454/Full-stack/tree/main/case_study)** · `React` `React Router` `Bootstrap` `Material UI`
+> Business website with Home, Products, Services and Contact pages, built from reusable React components.
 
 ---
 
@@ -101,7 +90,7 @@
 ### 🏆 Achievements
 
 - 🏅 **Milestone Achievement Award (2026)** — impactful contributions across 5+ initiatives
-- 🥇 **4th place** — AIML Class Excellence Championship (2024–25) among 100+ participants
+- 🏅 **4th place** — AIML Class Excellence Championship (2024–25) among 100+ participants
 - 🎯 **Academic Achiever Award** for consistent academic excellence
 - 🎨 **2nd place** — Anti-Ragging Awareness Week (50+ submissions)
 - 💻 Participated in **8+ hackathons** and technical competitions
