@@ -76,7 +76,6 @@
 ### 📜 Certifications
 
 - 🟧 **AWS Certified Developer** — Associate
-- 🟧 **AWS Certified Solutions Architect** — Associate
 - 🟧 **AWS Certified AI Practitioner**
 - 🟧 **AWS Certified Cloud Practitioner**
 - 🟦 **Microsoft Certified:** Azure AI Fundamentals
