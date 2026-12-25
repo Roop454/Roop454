@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rupinder Kaur</h1>
 
 <p align="center">
-  <b>Computer Science Engineer</b> · Full-Stack Developer · Cloud &amp; AI Certified · Data Science &amp; ML Enthusiast
+  <b>Computer Science Engineer</b> · Full-Stack Developer · Cloud &amp; AI Certified · Data Science &amp;  AI & ML Enthusiast
 </p>
 
 <p align="center">
